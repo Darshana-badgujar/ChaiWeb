@@ -3,7 +3,7 @@ import java.util.Map;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
-
+@CrossOrigin(origins = "https://chaiweb.onrender.com")
 @RestController
 @RequestMapping("/api/orders")
 public class OrderController {
