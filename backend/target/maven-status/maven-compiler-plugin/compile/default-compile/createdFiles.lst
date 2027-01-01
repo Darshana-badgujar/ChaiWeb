@@ -1,6 +1,0 @@
-com\chai\OrderController$OrderRequest.class
-com\chai\OrderController$OrderResponse.class
-com\chai\OrderRepository.class
-com\chai\OrderController.class
-com\chai\ChaiOrder.class
-com\chai\ChaiApp.class
